@@ -1,7 +1,7 @@
 {
- "code": 5,
- "version": "1.4",
- "file": "HomePanel-5.apk",
- "sha256": "78553bb4bd3d70b698b25baee393a22d171da36331d3f6935b8a5a1ca7ee316e",
- "notes": "Fixes installing updates. Turning on the TV opens the LG home screen."
+ "code": 6,
+ "version": "1.5",
+ "file": "HomePanel-6.apk",
+ "sha256": "b9fb3872c5be3566c082163fa28f9bc0a66d4f0829182bc634c3781ac22e185c",
+ "notes": "Adds YouTube TV and YouTube buttons."
 }
