@@ -1,7 +1,7 @@
 {
- "code": 4,
- "version": "1.3",
- "file": "HomePanel-4.apk",
- "sha256": "30f6eaf89f89d8c3342965853bce4bb188a048d0f69e4473f013b9a3f33cd94f",
- "notes": "Turning on the TV now opens the LG home screen."
+ "code": 5,
+ "version": "1.4",
+ "file": "HomePanel-5.apk",
+ "sha256": "78553bb4bd3d70b698b25baee393a22d171da36331d3f6935b8a5a1ca7ee316e",
+ "notes": "Fixes installing updates. Turning on the TV opens the LG home screen."
 }
