@@ -1,7 +1,7 @@
 {
- "code": 6,
- "version": "1.5",
- "file": "HomePanel-6.apk",
- "sha256": "b9fb3872c5be3566c082163fa28f9bc0a66d4f0829182bc634c3781ac22e185c",
- "notes": "Adds YouTube TV and YouTube buttons."
+ "code": 7,
+ "version": "1.6",
+ "file": "HomePanel-7.apk",
+ "sha256": "004cd9e80587a33880c3aa5a969e3ec86ce5cb3a1a4b08d04c59c4539f4ce054",
+ "notes": "Simpler TV panel: YouTube TV, YouTube, Home and Off in one place."
 }
